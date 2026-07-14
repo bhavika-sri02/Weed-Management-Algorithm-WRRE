@@ -10,6 +10,8 @@
 
 ## 📖 Overview
 
+![Graphical Abstract](assets/graphical_abstract.jpg)
+
 Weed management is one of the most critical challenges in agriculture. Conventional methods such as blanket herbicide spraying and manual weeding are often expensive, labor-intensive, and environmentally harmful.
 
 This repository contains the implementation of the **Weed Removal Recommendation Engine (WRRE)**, an AI-driven decision support system developed for **precision agriculture**.
@@ -32,6 +34,11 @@ The objective is to improve agricultural sustainability by reducing unnecessary 
 
 ---
 
+## ▶️ Workflow
+
+![Workflow](assets/workflow.jpg)
+
+---
 ## 🧠 Methodology
 
 The proposed framework follows these stages:
