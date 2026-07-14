@@ -1,0 +1,5 @@
+Image,Weed %,Class,Technique,Decision,Reasons,Cat Labor (€),Cat Machinery (€),Cat Herbicides (€),Cat Total (€),Uncat Labor (€),Uncat Machinery (€),Uncat Herbicides (€),Uncat Total (€)
+weed_1.jpg,6.74,A,Manual/Robot Hoeing,Apply Now,Conditions acceptable,831,375,0,1206,2080.88,82.75,21.24,2184.87
+weed_2.jpg,40.93,B,Mechanical/Tractor Hoeing,Apply Now,Conditions acceptable,2230,87,0,2317,1324.67,61.22,128.92,1514.81
+weed_3.jpg,57.03,C,Tractor Hoeing + Spot Spraying,Apply Now,Conditions acceptable,36,375,39,450,968.4,51.07,179.66,1199.12
+weed_4.jpg,85.07,D,Broadcast Spraying,Apply Now,Conditions acceptable,18,24,315,357,348.21,33.4,267.98,649.59
